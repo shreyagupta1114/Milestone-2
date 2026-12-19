@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    height: 100%;
+    background-color: #f8fafc;
+    color: #0f172a;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* React Flow polish */
+.react-flow__edge-path {
+  stroke: #64748b;
+  stroke-width: 2;
+  transition: stroke-width 150ms ease;
+}
+
+.react-flow__edge {
+  cursor: pointer;
+}
+
+.react-flow__edge:hover .react-flow__edge-path {
+  stroke-width: 3;
+}
+
+.react-flow__edge.selected .react-flow__edge-path {
+  stroke-width: 3.5;
+  filter: drop-shadow(0 0 3px rgba(79, 70, 229, 0.4));
+}
+
+.react-flow__edge-interaction {
+  cursor: pointer;
+  stroke-width: 18;
+}
+
+.react-flow__handle {
+  width: 12px;
+  height: 12px;
+  border: 2px solid #ffffff;
+  background: #6366f1;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.25);
+  transition: width 150ms ease, height 150ms ease, background-color 150ms ease, box-shadow 150ms ease;
+  cursor: crosshair;
+  opacity: 0.95;
+}
+
+.react-flow__handle:hover,
+.react-flow__node:hover .react-flow__handle {
+  width: 16px;
+  height: 16px;
+  background: #4338ca;
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.25);
+  opacity: 1;
+}
+
+.react-flow__handle.connectingto,
+.react-flow__handle.valid {
+  width: 18px;
+  height: 18px;
+  background: #10b981;
+  box-shadow: 0 0 0 5px rgba(16, 185, 129, 0.28);
+}
+
+.react-flow__handle::after {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border-radius: 9999px;
+}
+
+.react-flow__controls {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.08);
+  border: 1px solid #e2e8f0;
+}
+
+.react-flow__controls-button {
+  border-bottom: 1px solid #f1f5f9;
+  background: #ffffff;
+  color: #334155;
+}
+
+.react-flow__controls-button:hover {
+  background: #f8fafc;
+}
+
+.react-flow__minimap {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.08);
+}
+
+.react-flow__attribution {
+  display: none;
+}

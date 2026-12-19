@@ -1,0 +1,246 @@
+[
+  {
+    "id": "portfolio",
+    "name": "Creative Portfolio",
+    "category": "Personal",
+    "accent": "indigo",
+    "description": "Showcase your projects, skills, and contact info clearly for recruiters and freelance clients.",
+    "pages": [
+      {
+        "id": "home",
+        "title": "Home",
+        "purpose": "First impression with headline, featured work, and call-to-action.",
+        "notes": "Include hero intro, 3 highlighted projects, and a quick link to contact.",
+        "status": "planned",
+        "parentId": null
+      },
+      {
+        "id": "about",
+        "title": "About",
+        "purpose": "Share your story, skills, tools, and career timeline.",
+        "notes": "Add short bio, tech/design stack, and downloadable resume button.",
+        "status": "planned",
+        "parentId": "home"
+      },
+      {
+        "id": "projects",
+        "title": "Projects",
+        "purpose": "Grid of completed case studies with category filters.",
+        "notes": "Filter by web, mobile, and UI design.",
+        "status": "planned",
+        "parentId": "home"
+      },
+      {
+        "id": "case-study",
+        "title": "Case Study Detail",
+        "purpose": "Deep dive into problem, process, outcome, and metrics.",
+        "notes": "Template reused for each project card.",
+        "status": "planned",
+        "parentId": "projects"
+      },
+      {
+        "id": "services",
+        "title": "Services",
+        "purpose": "Explain freelance packages and typical timelines.",
+        "notes": "Mention discovery call and pricing tiers.",
+        "status": "planned",
+        "parentId": "home"
+      },
+      {
+        "id": "contact",
+        "title": "Contact",
+        "purpose": "Capture project inquiries with a simple form.",
+        "notes": "Include email, GitHub, LinkedIn, and availability status.",
+        "status": "planned",
+        "parentId": "home"
+      }
+    ]
+  },
+  {
+    "id": "ecommerce",
+    "name": "E-Commerce Store",
+    "category": "Retail",
+    "accent": "emerald",
+    "description": "Complete online storefront hierarchy from product discovery to checkout and order tracking.",
+    "pages": [
+      {
+        "id": "home",
+        "title": "Home",
+        "purpose": "Highlight featured collections, promotions, and bestsellers.",
+        "notes": "Hero banner, category tiles, trust badges, newsletter signup.",
+        "status": "planned",
+        "parentId": null
+      },
+      {
+        "id": "shop",
+        "title": "Shop All",
+        "purpose": "Filterable product catalog with search and sorting.",
+        "notes": "Filters for price, size, color, and availability.",
+        "status": "planned",
+        "parentId": "home"
+      },
+      {
+        "id": "product-detail",
+        "title": "Product Detail",
+        "purpose": "Photos, variant selector, reviews, and add-to-cart action.",
+        "notes": "Include shipping estimate and related products.",
+        "status": "planned",
+        "parentId": "shop"
+      },
+      {
+        "id": "cart",
+        "title": "Shopping Cart",
+        "purpose": "Review selected items, quantities, and promo codes.",
+        "notes": "Show subtotal and free shipping progress bar.",
+        "status": "planned",
+        "parentId": "home"
+      },
+      {
+        "id": "checkout",
+        "title": "Checkout",
+        "purpose": "Collect shipping address, delivery option, and payment.",
+        "notes": "Support guest checkout to reduce drop-off.",
+        "status": "planned",
+        "parentId": "cart"
+      },
+      {
+        "id": "order-confirmation",
+        "title": "Order Confirmation",
+        "purpose": "Display order number, summary, and tracking link.",
+        "notes": "Trigger confirmation email after purchase.",
+        "status": "planned",
+        "parentId": "checkout"
+      },
+      {
+        "id": "account",
+        "title": "My Account",
+        "purpose": "Manage saved addresses, order history, and wishlist.",
+        "notes": "Sign-in and password reset flow.",
+        "status": "planned",
+        "parentId": "home"
+      },
+      {
+        "id": "faq",
+        "title": "Help & Returns",
+        "purpose": "Answer shipping, return policy, and warranty questions.",
+        "notes": "Accordion layout with link to support form.",
+        "status": "planned",
+        "parentId": "home"
+      }
+    ]
+  },
+  {
+    "id": "blog",
+    "name": "Editorial Blog",
+    "category": "Content",
+    "accent": "amber",
+    "description": "Structured publishing layout optimized for discoverability, topic hubs, and newsletter growth.",
+    "pages": [
+      {
+        "id": "home",
+        "title": "Home",
+        "purpose": "Featured story, latest articles feed, and subscribe box.",
+        "notes": "Keep scannable with reading time badges.",
+        "status": "planned",
+        "parentId": null
+      },
+      {
+        "id": "categories",
+        "title": "Topics",
+        "purpose": "Browse articles grouped by subject or tag.",
+        "notes": "Show article counts per category.",
+        "status": "planned",
+        "parentId": "home"
+      },
+      {
+        "id": "article",
+        "title": "Article Detail",
+        "purpose": "Clean reading view with TOC, author card, and share links.",
+        "notes": "Add related posts at bottom of page.",
+        "status": "planned",
+        "parentId": "categories"
+      },
+      {
+        "id": "authors",
+        "title": "Authors",
+        "purpose": "Profiles of contributors and their published pieces.",
+        "notes": "Links to social profiles.",
+        "status": "planned",
+        "parentId": "home"
+      },
+      {
+        "id": "newsletter",
+        "title": "Newsletter",
+        "purpose": "Dedicated landing page explaining weekly digest value.",
+        "notes": "Include sample issue preview.",
+        "status": "planned",
+        "parentId": "home"
+      },
+      {
+        "id": "about",
+        "title": "About & Pitch",
+        "purpose": "Editorial mission and guidelines for guest writers.",
+        "notes": "Simple submission form for story pitches.",
+        "status": "planned",
+        "parentId": "home"
+      }
+    ]
+  },
+  {
+    "id": "restaurant",
+    "name": "Local Restaurant",
+    "category": "Hospitality",
+    "accent": "rose",
+    "description": "Help diners browse the menu, book a table, check hours, and order takeout effortlessly.",
+    "pages": [
+      {
+        "id": "home",
+        "title": "Home",
+        "purpose": "Atmosphere hero, hours, address, and Reserve button.",
+        "notes": "Feature signature dishes and guest ratings.",
+        "status": "planned",
+        "parentId": null
+      },
+      {
+        "id": "menu",
+        "title": "Menu",
+        "purpose": "Starters, mains, desserts, and drinks with dietary tags.",
+        "notes": "Mark vegetarian, vegan, and gluten-free items.",
+        "status": "planned",
+        "parentId": "home"
+      },
+      {
+        "id": "reservations",
+        "title": "Reservations",
+        "purpose": "Let guests select party size, date, and seating time.",
+        "notes": "Add phone fallback for large groups.",
+        "status": "planned",
+        "parentId": "home"
+      },
+      {
+        "id": "order-online",
+        "title": "Order Online",
+        "purpose": "Pickup and delivery menu with checkout integration.",
+        "notes": "Display estimated prep time.",
+        "status": "planned",
+        "parentId": "menu"
+      },
+      {
+        "id": "catering",
+        "title": "Private Events",
+        "purpose": "Showcase catering packages and private dining room.",
+        "notes": "Inquiry form for event dates and headcount.",
+        "status": "planned",
+        "parentId": "home"
+      },
+      {
+        "id": "location",
+        "title": "Hours & Location",
+        "purpose": "Embedded map, parking tips, and contact details.",
+        "notes": "List holiday hours prominently.",
+        "status": "planned",
+        "parentId": "home"
+      }
+    ]
+  }
+]
